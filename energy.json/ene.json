@@ -1,0 +1,7 @@
+[
+    {"Year": 2023, "Month": 1, "Sector": "Commercial", "Total Renewable Energy": 9.876, "Solar Energy": 2.123, "Wind Energy": 0.055, "Biomass Energy": 7.123, "Fuel Ethanol, Excluding Denaturant": 0.0},
+    {"Year": 2023, "Month": 1, "Sector": "Electric Power", "Total Renewable Energy": 295.432, "Solar Energy": 62.543, "Wind Energy": 150.123, "Biomass Energy": 0.105, "Fuel Ethanol, Excluding Denaturant": 0.0},
+    {"Year": 2023, "Month": 1, "Sector": "Industrial", "Total Renewable Energy": 201.456, "Solar Energy": 7.123, "Wind Energy": 0.0, "Biomass Energy": 201.456, "Fuel Ethanol, Excluding Denaturant": 0.0},
+    {"Year": 2023, "Month": 1, "Sector": "Residential", "Total Renewable Energy": 33.987, "Solar Energy": 14.567, "Wind Energy": 0.0, "Biomass Energy": 0.0, "Fuel Ethanol, Excluding Denaturant": 0.0},
+    {"Year": 2023, "Month": 1, "Sector": "Transportation", "Total Renewable Energy": 158.987, "Solar Energy": 0.0, "Wind Energy": 0.0, "Biomass Energy": 158.987, "Fuel Ethanol, Excluding Denaturant": 138.543}
+]
